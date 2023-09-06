@@ -38,6 +38,8 @@ from llama_index.vector_stores.types import (
 import os
 import openai
 
+import utils.transport
+import utils.session
 openai.api_key = os.environ.get("OPENAI_API_KEY")
 
 # try:
